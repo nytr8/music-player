@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: #28175D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+}
+
+
+
+.top-title {
+    background-color: #1A0D43;
+    width: 80%;
+    height: 8%;
+    padding: 20px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.top-title h2 {
+    color: white;
+
+}
+
+.top-container {
+    width: 80%;
+    height: 52%;
+    background-color: #1A0D43;
+    display: flex;
+
+}
+
+.top-left {
+    width: 50%;
+    height: 100%;
+    background-color: #1A0D43;
+    overflow: hidden;
+}
+
+.title-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.289);
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.titles img {
+    width: 10%;
+    border-radius: 10px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+
+}
+
+.titles {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.titles p {
+    padding-left: 20px;
+}
+
+.titles p:nth-child(1) {
+    color: white;
+    font-size: 25px;
+}
+
+.titles p:nth-child(2) {
+    color: white;
+    font-size: 15px;
+}
+
+.duration p {
+    font-size: 20px;
+    color: white;
+    padding-right: 30px;
+}
+
+.top-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    background-color: #1A0D43;
+    justify-content: center;
+}
+
+.top-right img {
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    margin: 10px;
+
+}
+
+.middle-container {
+    width: 80%;
+    height: 30%;
+    background-color: #1A0D43;
+    padding-left: 10px;
+
+}
+
+.middle-container h2 {
+
+    color: white;
+    margin-bottom: 20px;
+}
+
+.mid-below-container {
+    /* background-color: green; */
+    display: flex;
+    gap: 50px;
+}
+
+.mid-contents {
+    width: 110px;
+    cursor: pointer;
+    color: white;
+    font-family: sans-serif;
+    text-wrap: nowrap;
+    overflow: hidden;
+}
+
+.mid-contents img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    /* Always square like Spotify */
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.mid-contents h3 {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.mid-contents p {
+    margin-top: 2px;
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.rotate-icon {
+    transform: rotate(180deg);
+    display: inline-block;
+}
+
+.bottom-container {
+    width: 80%;
+    height: 10%;
+    background-color: #24174D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-left {
+    width: 40%;
+    background-color: #24174D;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.bottom-left i {
+    font-size: 50px;
+    color: white;
+
+}
+
+.bottom-right {
+    width: 60%;
+    background-color: #24174D;
+    display: flex;
+    align-items: center;
+}
+
+.bottom-right img {
+    object-fit: cover;
+    object-position: center;
+    width: 130px;
+    height: 70px;
+    /* aspect-ratio: 5/4; */
+    border-radius: 10px;
+
+}
+
+.btc {
+    display: flex;
+    gap: 10px;
+    width: 80%;
+}
+
+.btc>div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 80%;
+    justify-content: center;
+}
+
+.btc h4 {
+    color: white;
+    font-size: 15px;
+}
+
+h4>span {
+    color: rgba(255, 255, 255, 0.498);
+    font-size: 10px;
+}
+
+.outer {
+    width: 100%;
+    height: 5px;
+    background-color: grey;
+    border-radius: 20px;
+}
+
+.inner {
+    width: 20%;
+    height: 5px;
+    background-color: rgb(212, 66, 66);
+    border-radius: 20px;
+}
+
+.text-bottom {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    width: 100%;
+}
