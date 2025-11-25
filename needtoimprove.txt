@@ -1,0 +1,2 @@
+need to a feature when the song is complete it automatically goes to next song.
+fix the play pause intiallly wheni click play pause it reacts to click even if song is not playing 
